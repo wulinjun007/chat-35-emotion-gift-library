@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" role="img" aria-label="mrdoob/three.js 评分卡">
+<rect width="360" height="260" fill="#fbf7f0"/><rect x="0" y="4" width="120" height="10" fill="#e2463d" opacity=".55"/><rect x="90" y="4" width="120" height="10" fill="#f5c518" opacity=".55"/><rect x="180" y="4" width="120" height="10" fill="#36b39a" opacity=".55"/>
+<text x="20" y="34" font-size="13" fill="#6a5a4e">#03 · 实测通过</text>
+<text x="20" y="62" font-size="18" font-weight="700" fill="#3a2a20">mrdoob/three.js</text>
+<text x="20" y="92" font-size="13" fill="#3a2a20">3D 场景，适合时光胶囊、隧道类效果</text>
+<text x="20" y="162" font-size="12" fill="#6a5a4e">适配</text><rect x="90" y="150" width="200" height="14" fill="#eadfd0"/><rect x="90" y="150" width="150" height="14" fill="#c23a32"/><text x="300" y="162" font-size="12" fill="#3a2a20">30/40</text><text x="20" y="184" font-size="12" fill="#6a5a4e">协同</text><rect x="90" y="172" width="200" height="14" fill="#eadfd0"/><rect x="90" y="172" width="160" height="14" fill="#c23a32"/><text x="300" y="184" font-size="12" fill="#3a2a20">24/30</text><text x="20" y="206" font-size="12" fill="#6a5a4e">追踪恢复</text><rect x="90" y="194" width="200" height="14" fill="#eadfd0"/><rect x="90" y="194" width="120" height="14" fill="#c23a32"/><text x="300" y="206" font-size="12" fill="#3a2a20">12/20</text><text x="20" y="228" font-size="12" fill="#6a5a4e">维护许可</text><rect x="90" y="216" width="200" height="14" fill="#eadfd0"/><rect x="90" y="216" width="200" height="14" fill="#c23a32"/><text x="300" y="228" font-size="12" fill="#3a2a20">10/10</text>
+<text x="340" y="62" font-size="30" font-weight="700" text-anchor="end" fill="#c23a32">76</text>
+<text x="20" y="250" font-size="11" fill="#6a5a4e">MIT · 最新提交 0755c97 · 2026-12-17 17:40 上海时间</text>
+</svg>

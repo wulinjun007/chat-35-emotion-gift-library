@@ -1,0 +1,21 @@
+{
+ "versions": {
+  "three": "0.187.0 / MIT",
+  "gsap": "3.15.1 / Standard 'no charge' license: https://gsap.com/standard-license.",
+  "animejs": "5.1.0 / MIT"
+ },
+ "three": {
+  "children": 1,
+  "vertices": 306,
+  "sizeX": 4,
+  "sizeY": 2
+ },
+ "gsap": {
+  "final": 36,
+  "updates": 73,
+  "monotonic": true
+ },
+ "anime": {
+  "final": 1
+ }
+}
